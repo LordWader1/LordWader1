@@ -40,7 +40,7 @@ I build automated backend tools, responsive web applications, and media-processi
 
 | Project | Description | Tech Stack | Repository / Demo |
 | :--- | :--- | :--- | :--- |
-| **🎬 Video Watermark Telegram Bot** | Automated media bot capable of processing and embedding custom text/image watermarks on video files up to **2 GB** using asynchronous queue management. | `Python` `Pyrogram` `FFmpeg` | [🔗 View Repo](https://gitlab.com/MrDOOM/wtermarktgbot) |
+| **🎬 Video Watermark Telegram Bot** | Automated media bot capable of processing and embedding custom text/image watermarks on video files up to **2 GB** using asynchronous queue management. | `Python` `Pyrogram` `FFmpeg` | [🔗 View Repo](https://github.com/LordWader1/watermarktgbot.git) |
 | **🌐 Personal Developer Portfolio** | Fast, mobile-responsive portfolio website showcasing my projects, technical skills, and development journey. | `HTML5` `CSS3` `JavaScript` | [🔗 Live Demo](https://YOUR_PORTFOLIO_LINK) |
 | **⚡ Upcoming Hackathon Project** | Building a full-stack utility focused on workflow automation and real-time collaboration. | `Python` `Web APIs` | *In Progress* |
 
