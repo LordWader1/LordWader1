@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=210&section=header&text=Hi%20there%2C%20I'm%20Aayush%20Kumar%20%F0%9F%91%8B&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Tech%20CSE%20Undergrad%20%7C%20Hackathon%20%26%20Automation%20Builder&descSize=15&descAlignY=60&animation=fadeIn" alt="Aayush Kumar Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there%2C%20I%20am%20Aayush%20Kumar&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Tech%20CSE%20Undergrad%20%7C%20Hackathon%20%26%20Automation%20Builder&descSize=15&descAlignY=60&animation=fadeIn" alt="Aayush Kumar Header Banner" />
   <br />
   <a href="https://github.com/LordWader1">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+High-Capacity+Telegram+Automation+%26+Media+Bots;Crafting+Responsive+Full-Stack+Web+Applications;Solving+DSA+Problems+in+C%2B%2B+%26+Python;Turning+Ideas+Into+Clean%2C+Working+Software" alt="Typing Animation" />
@@ -128,12 +128,12 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=LordWader1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="Aayush's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LordWader1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=LordWader1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="Aayush GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LordWader1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=LordWader1&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=LordWader1&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
   <br />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=LordWader1&bg_color=0d1117&color=38bdf8&line=0284c7&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LordWader1&bg_color=0d1117&color=38bdf8&line=0284c7&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
 </div>
 
 ---
@@ -155,5 +155,5 @@
   </a>
   <br /><br />
   <p><i>⭐ "Code, learn, ship, repeat."</i></p>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=110&section=footer" alt="Footer Wave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" alt="Footer Wave" />
 </div>
