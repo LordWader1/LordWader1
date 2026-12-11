@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there%2C%20I%20am%20Aayush%20Kumar&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Tech%20CSE%20Undergrad%20%7C%20Hackathon%20%26%20Automation%20Builder&descSize=15&descAlignY=60&animation=fadeIn" alt="Aayush Kumar Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20there%2C%20I%20am%20Aayush%20Kumar&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20B.Tech%20CSE%20Undergrad%20%E2%80%A2%20Hackathon%20and%20Automation%20Builder&descSize=15&descAlignY=60&animation=fadeIn" alt="Aayush Kumar Header Banner" />
   <br />
   <a href="https://github.com/LordWader1">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+High-Capacity+Telegram+Automation+%26+Media+Bots;Crafting+Responsive+Full-Stack+Web+Applications;Solving+DSA+Problems+in+C%2B%2B+%26+Python;Turning+Ideas+Into+Clean%2C+Working+Software" alt="Typing Animation" />
