@@ -32,7 +32,7 @@
         <li>⚙️ <b>What I Build:</b> Asynchronous Telegram bots, FFmpeg media pipelines &amp; clean web UIs</li>
         <li>🏆 <b>Community:</b> Competitive programming, open-source &amp; rapid hackathon prototyping</li>
         <li>🌱 <b>North Star:</b> Growing into a well-rounded <b>Full-Stack &amp; Systems Engineer</b></li>
-        <li>📫 <b>Reach Me:</b> <a href="mailto:your.email@example.com"><code>your.email@example.com</code></a></li>
+       </code></a></li>
       </ul>
     </td>
     <td width="48%" valign="top">
